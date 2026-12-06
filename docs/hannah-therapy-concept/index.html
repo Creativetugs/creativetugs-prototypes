@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compassionate, collaborative therapy with Hannah Geisler, Professional Counselor Associate in Monroe, Connecticut. In-person and online sessions available.">
+  <meta name="theme-color" content="#e51e2a">
+  <title>Hannah Geisler Therapy | A Space to Feel Heard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #e51e2a;
+      --red-dark: #bd1722;
+      --ink: #242326;
+      --muted: #68656a;
+      --paper: #fffdfb;
+      --blush: #fff1f0;
+      --line: #eee5e2;
+      --white: #fff;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --shadow: 0 22px 70px rgba(53, 25, 27, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .creative-bar { background: #191719; color: #fff; text-align: center; padding: 9px 16px; font-size: 12px; letter-spacing: .02em; }
+    .creative-bar a { color: #fff; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+    .topline { background: var(--blush); color: #5f4b4b; font-size: 12px; }
+    .topline-inner { max-width: 1160px; margin: auto; padding: 9px 24px; display: flex; justify-content: space-between; gap: 18px; align-items: center; }
+    .topline p { margin: 0; }
+    .topline a { font-weight: 700; white-space: nowrap; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(255,253,251,.94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(238,229,226,.85); }
+    .nav-wrap { max-width: 1160px; margin: auto; padding: 13px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 190px; }
+    .brand img { width: 54px; height: 48px; object-fit: contain; }
+    .brand-name { font-family: var(--serif); font-size: 17px; line-height: 1.1; }
+    .brand-name small { display: block; font-family: var(--sans); font-size: 9px; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); margin-top: 5px; }
+    nav { display: flex; align-items: center; gap: 30px; font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    nav a:not(.btn):hover { color: var(--red); }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; background: var(--red); color: white; padding: 14px 22px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .04em; transition: .2s ease; border: 1px solid var(--red); }
+    .btn:hover { background: var(--red-dark); border-color: var(--red-dark); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--red); }
+    .btn-outline:hover { color: #fff; }
+    .menu-toggle { display: none; border: 1px solid var(--line); border-radius: 50%; background: #fff; width: 44px; height: 44px; font-size: 20px; color: var(--ink); }
+    .hero { overflow: hidden; position: relative; background: linear-gradient(110deg,#fff9f6 0%,#fffdfb 58%,#fce9e7 100%); }
+    .hero:before { content: ""; position: absolute; width: 520px; height: 520px; border: 1px solid rgba(229,30,42,.12); border-radius: 50%; right: -150px; top: -200px; }
+    .hero-inner { max-width: 1160px; margin: auto; padding: 82px 24px 86px; display: grid; grid-template-columns: 1.02fr .98fr; gap: 62px; align-items: center; position: relative; }
+    .eyebrow { color: var(--red); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .17em; display: flex; align-items: center; gap: 10px; }
+    .eyebrow:before { content: ""; width: 28px; height: 1px; background: var(--red); }
+    h1,h2,h3 { font-family: var(--serif); font-weight: 500; line-height: 1.12; }
+    h1 { font-size: clamp(42px,5.3vw,68px); letter-spacing: -.035em; margin: 20px 0 20px; max-width: 610px; }
+    h1 em { color: var(--red); font-weight: 500; }
+    .hero-copy { max-width: 520px; color: #625c5c; font-size: 16px; margin: 0 0 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .micro-note { font-size: 11px; color: #8a7d7d; margin-top: 15px; }
+    .hero-visual { position: relative; min-height: 490px; }
+    .hero-photo { position: absolute; right: 35px; top: 0; width: min(82%,420px); height: 470px; object-fit: cover; object-position: center 28%; border-radius: 210px 210px 18px 18px; box-shadow: var(--shadow); }
+    .photo-caption { position: absolute; left: 0; bottom: 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; box-shadow: var(--shadow); max-width: 220px; }
+    .photo-caption strong { display: block; font-family: var(--serif); font-size: 17px; }
+    .photo-caption span { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+    .heart-stamp { position: absolute; right: 0; bottom: 45px; width: 92px; height: 92px; object-fit: contain; background: #fff; padding: 8px; border-radius: 50%; box-shadow: var(--shadow); }
+    .trust-strip { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .trust-inner { max-width: 1160px; margin: auto; padding: 21px 24px; display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 12px; color: #575157; font-size: 12px; font-weight: 600; text-align: center; }
+    .trust-icon { color: var(--red); font-size: 20px; }
+    section { scroll-margin-top: 90px; }
+    .section { max-width: 1160px; margin: auto; padding: 100px 24px; }
+    .section-heading { max-width: 660px; margin: 0 auto 48px; text-align: center; }
+    .section-heading .eyebrow { justify-content: center; }
+    .section-heading h2 { font-size: clamp(34px,4vw,48px); margin: 15px 0; }
+    .section-heading p { color: var(--muted); margin: 0; }
+    .intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 72px; align-items: center; }
+    .intro-photo-wrap { position: relative; padding: 0 28px 28px 0; }
+    .intro-photo-wrap:after { content: ""; position: absolute; z-index: -1; right: 0; bottom: 0; width: 78%; height: 76%; background: var(--blush); border-radius: 12px; }
+    .intro-photo { width: 100%; height: 480px; object-fit: cover; object-position: center 25%; border-radius: 10px; }
+    .intro-copy h2 { font-size: clamp(34px,4vw,46px); margin: 15px 0 20px; }
+    .intro-copy p { color: var(--muted); }
+    .signature { font-family: var(--serif); font-style: italic; font-size: 23px; color: var(--red); margin-top: 22px; }
+    .services-section { background: #fff6f4; }
+    .services-grid { max-width: 1160px; margin: auto; padding: 95px 24px 100px; }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+    .service-card { background: #fff; border: 1px solid #f0e4e1; border-radius: 16px; padding: 28px 25px; min-height: 220px; transition: .2s ease; }
+    .service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .service-icon { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--blush); color: var(--red); font-size: 20px; }
+    .service-card h3 { font-size: 23px; margin: 20px 0 9px; }
+    .service-card p { font-size: 13px; color: var(--muted); margin: 0; }
+    .approach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+    .approach-grid h2 { font-size: clamp(34px,4vw,46px); margin: 14px 0 18px; }
+    .approach-grid p { color: var(--muted); }
+    .approach-image { width: 100%; height: 430px; object-fit: cover; border-radius: 18px; }
+    .check-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin-top: 25px; }
+    .check-list span { font-size: 13px; font-weight: 600; color: #4d484c; }
+    .check-list span:before { content: "✓"; color: var(--red); font-weight: 700; margin-right: 9px; }
+    .quote-section { background: #211d20; color: #fff; }
+    .quote-inner { max-width: 900px; padding: 86px 24px; margin: auto; text-align: center; }
+    .quote-mark { color: #ff777d; font-family: var(--serif); font-size: 58px; line-height: .7; }
+    blockquote { font-family: var(--serif); font-size: clamp(23px,3vw,34px); line-height: 1.4; margin: 25px 0; }
+    .quote-author { color: #e7cfd0; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; }
+    .quote-note { color: #c6bfc2; font-size: 11px; margin-top: 24px; }
+    .details-section { background: #fff; }
+    .details-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+    .detail-card { border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+    .detail-card h3 { font-size: 22px; margin: 0 0 14px; }
+    .detail-card p,.detail-card li { color: var(--muted); font-size: 13px; }
+    .detail-card ul { padding-left: 18px; margin: 0; }
+    .cta-section { background: var(--red); color: #fff; }
+    .cta-inner { max-width: 1160px; padding: 75px 24px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 35px; }
+    .cta-inner h2 { font-size: clamp(32px,4vw,46px); margin: 0 0 12px; }
+    .cta-inner p { color: rgba(255,255,255,.86); margin: 0; }
+    .cta-section .btn { background: #fff; color: var(--red); border-color: #fff; white-space: nowrap; }
+    .cta-section .btn:hover { background: #ffe9e9; }
+    footer { background: #211d20; color: #fff; }
+    .footer-inner { max-width: 1160px; margin: auto; padding: 58px 24px 25px; }
+    .footer-top { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding-bottom: 35px; border-bottom: 1px solid rgba(255,255,255,.13); }
+    .footer-brand { display: flex; gap: 15px; align-items: center; }
+    .footer-brand img { width: 70px; height: 62px; object-fit: contain; background: #fff; border-radius: 8px; padding: 5px; }
+    .footer-brand strong { display: block; font-family: var(--serif); font-size: 20px; }
+    .footer-brand span { display: block; font-size: 11px; color: #c8bec1; }
+    .footer-bottom { display: flex; justify-content: space-between; gap: 30px; padding-top: 28px; color: #c8bec1; font-size: 11px; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; }
+    .disclaimer { max-width: 1160px; margin: auto; padding: 0 24px 30px; color: #a99fa3; font-size: 10px; }
+    @media (max-width: 850px) {
+      nav { gap: 16px; }
+      nav a { font-size: 10px; }
+      .hero-inner { gap: 28px; }
+      .hero-visual { min-height: 410px; }
+      .hero-photo { height: 390px; right: 15px; }
+      .heart-stamp { width: 74px; height: 74px; }
+      .intro-grid,.approach-grid { gap: 38px; }
+      .cards { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 650px) {
+      .topline-inner { justify-content: center; text-align: center; flex-wrap: wrap; gap: 3px 12px; }
+      .nav-wrap { padding: 10px 18px; }
+      .menu-toggle { display: block; }
+      nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fffdfb; padding: 18px 24px 24px; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 18px; box-shadow: 0 18px 30px rgba(0,0,0,.06); }
+      nav.open { display: flex; }
+      nav .btn { align-self: flex-start; }
+      .hero-inner { padding: 55px 22px 60px; grid-template-columns: 1fr; gap: 38px; }
+      h1 { font-size: 45px; }
+      .hero-copy { font-size: 14px; }
+      .hero-visual { min-height: 390px; max-width: 460px; width: 100%; margin: auto; }
+      .hero-photo { width: 78%; height: 375px; right: 8%; }
+      .photo-caption { bottom: 5px; }
+      .heart-stamp { right: 2%; bottom: 24px; }
+      .trust-inner { grid-template-columns: 1fr; gap: 13px; padding: 20px; }
+      .trust-item { justify-content: flex-start; text-align: left; }
+      .section,.services-grid { padding: 70px 22px; }
+      .section-heading { margin-bottom: 34px; }
+      .intro-grid,.approach-grid { grid-template-columns: 1fr; gap: 34px; }
+      .intro-photo { height: 390px; }
+      .approach-image { height: 330px; }
+      .cards,.details-grid { grid-template-columns: 1fr; }
+      .service-card { min-height: 0; }
+      .check-list { grid-template-columns: 1fr; }
+      .quote-inner { padding: 68px 22px; }
+      .cta-inner { padding: 58px 22px; flex-direction: column; align-items: flex-start; }
+      .footer-top,.footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="creative-bar">Website concept by <a href="https://creativetugs.com/" target="_blank" rel="noopener">Creative Tugs</a> · <a href="https://calendly.com/creativetugs/30min" target="_blank" rel="noopener">Book a conversation</a></div>
+  <div class="topline">
+    <div class="topline-inner">
+      <p>A welcoming space for support, understanding, and personal growth.</p>
+      <a href="tel:+14752525454">Call Hannah · (475) 252-5454</a>
+    </div>
+  </div>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Hannah the Heart Therapy home">
+        <img src="assets/hth-logo.webp" alt="HTH heart logo">
+        <span class="brand-name">Hannah the Heart<small>Therapy &amp; Counseling</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="main-nav">
+        <a href="#about">About Hannah</a>
+        <a href="#services">How I can help</a>
+        <a href="#approach">My approach</a>
+        <a href="#kind-words">Kind words</a>
+        <a class="btn" href="#contact">Free 15-min consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">A space to feel heard</div>
+          <h1>You don't have to figure it all out <em>alone.</em></h1>
+          <p class="hero-copy">Therapy can be a place to pause, feel understood, and find a way forward. Hannah offers compassionate, collaborative support for children, teens, adults, couples, and families.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Start with a free consultation <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#about">Get to know Hannah</a>
+          </div>
+          <p class="micro-note">In-person and online therapy · Monroe, Connecticut</p>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-photo" src="assets/hannah-portrait-rust.webp" alt="Hannah Geisler smiling in a warm, welcoming portrait">
+          <div class="photo-caption"><strong>Hannah Geisler</strong><span>Professional Counselor Associate</span></div>
+          <img class="heart-stamp" src="assets/hth-logo.webp" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust-inner">
+        <div class="trust-item"><span class="trust-icon">♡</span> A compassionate, judgment-free space</div>
+        <div class="trust-item"><span class="trust-icon">⌂</span> In-person and online sessions</div>
+        <div class="trust-item"><span class="trust-icon">✳</span> Support for individuals and families</div>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="intro-grid">
+        <div class="intro-photo-wrap">
+          <img class="intro-photo" src="assets/hannah-headshot.webp" alt="Professional headshot of Hannah Geisler">
+        </div>
+        <div class="intro-copy">
+          <div class="eyebrow">A little about me</div>
+          <h2>Real support. Room to grow. A place to be yourself.</h2>
+          <p>I'm Hannah Geisler, a Professional Counselor Associate. I've worked with adults navigating substance use, and with children, teens, and families facing challenging and sometimes overwhelming situations.</p>
+          <p>I believe therapy should be a safe space where you can speak openly and be met with compassion and hope. My style is warm and lovingly assertive: I listen carefully, then offer thoughtful feedback to help you build resilience and move toward the life you want.</p>
+          <p>Whether you're facing a difficult season, working through grief or relationship stress, or looking to understand yourself better, we can start with your story.</p>
+          <div class="signature">Hannah</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-grid">
+        <div class="section-heading">
+          <div class="eyebrow">How I can support you</div>
+          <h2>Care that meets you where you are</h2>
+          <p>Therapy is personal. We can explore what is happening in your life and work together on the support that feels right for you.</p>
+        </div>
+        <div class="cards">
+          <article class="service-card"><div class="service-icon">♡</div><h3>Addiction &amp; substance use</h3><p>Support for people navigating substance use, recovery, and the impact addiction can have on individuals and families.</p></article>
+          <article class="service-card"><div class="service-icon">✿</div><h3>Anxiety &amp; mood</h3><p>A supportive place to explore anxiety, depression, stress, self-esteem, and emotional challenges.</p></article>
+          <article class="service-card"><div class="service-icon">⌂</div><h3>Children, teens &amp; families</h3><p>Helping young people and families work through difficult experiences, communication challenges, and changing dynamics.</p></article>
+          <article class="service-card"><div class="service-icon">♡</div><h3>Couples &amp; relationships</h3><p>Space to work on relationship concerns, family conflict, connection, and healthier ways of relating.</p></article>
+          <article class="service-card"><div class="service-icon">❋</div><h3>Grief, trauma &amp; life changes</h3><p>Compassionate support as you navigate loss, trauma, divorce, transitions, and other demanding seasons.</p></article>
+          <article class="service-card"><div class="service-icon">✧</div><h3>Personal growth &amp; coping</h3><p>Build self-awareness, emotional skills, and practical ways to respond to life's everyday challenges.</p></article>
+        </div>
+        <p style="text-align:center;color:#827477;font-size:11px;margin:24px 0 0">Services are discussed collaboratively to understand your needs and determine whether the fit is appropriate.</p>
+      </div>
+    </section>
+
+    <section class="section" id="approach">
+      <div class="approach-grid">
+        <div>
+          <div class="eyebrow">What therapy can feel like</div>
+          <h2>A conversation built around you.</h2>
+          <p>You don't need to have the perfect words or know exactly where to begin. The first step can simply be a conversation about what has been weighing on you.</p>
+          <p>Hannah's approach is compassionate and collaborative, with an emphasis on listening, understanding your experiences, and offering thoughtful feedback. Her listed approaches include CBT, DBT, family and marital therapy, mindfulness-based work, motivational interviewing, person-centered, play therapy, and strength-based approaches.</p>
+          <div class="check-list">
+            <span>Listen without judgment</span><span>Build practical coping skills</span>
+            <span>Understand patterns</span><span>Strengthen relationships</span>
+            <span>Grow at your own pace</span><span>Focus on your strengths</span>
+          </div>
+        </div>
+        <img class="approach-image" src="assets/hannah-garden.webp" alt="Hannah smiling outdoors in a garden setting">
+      </div>
+    </section>
+
+    <section class="quote-section" id="kind-words">
+      <div class="quote-inner">
+        <div class="quote-mark">“</div>
+        <blockquote>Hannah is warm and very easy to speak with. Highly recommend!</blockquote>
+        <div class="quote-author">John Morrison · Clinical Social Work/Therapist, LCSW</div>
+        <p class="quote-note">Shared endorsement from Hannah's Psychology Today profile.</p>
+      </div>
+    </section>
+
+    <section class="section details-section">
+      <div class="section-heading">
+        <div class="eyebrow">The practical details</div>
+        <h2>Making a first step feel simpler</h2>
+        <p>Here are a few details to help you decide whether reaching out feels right.</p>
+      </div>
+      <div class="details-grid">
+        <article class="detail-card"><h3>Who I work with</h3><p>Children, preteens, teens, adults, and older adults. Individual, couples, and family sessions are listed in Hannah's practice information.</p></article>
+        <article class="detail-card"><h3>Where sessions happen</h3><p>Garden of Hope Counseling LLC<br>755 Main Street, Monroe, CT 06468<br>In-person and online sessions. Tuesday through Saturday.</p></article>
+        <article class="detail-card"><h3>Insurance &amp; payment</h3><p>Insurance listed includes Aetna, Anthem, Blue Cross/Blue Shield, and HUSKY Health/Medicaid. Please contact the practice to confirm current coverage and benefits.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="cta-inner">
+        <div>
+          <h2>Ready to start with a conversation?</h2>
+          <p>Call Hannah to ask a question or arrange a free 15-minute consultation.</p>
+        </div>
+        <a class="btn" href="tel:+14752525454">Call (475) 252-5454 <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="#home">
+          <img src="assets/hth-logo.webp" alt="">
+          <span><strong>Hannah the Heart</strong><span>Therapy &amp; Counseling · A space to feel heard</span></span>
+        </a>
+        <a class="btn" href="tel:+14752525454">Call Hannah</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Hannah the Heart Therapy. All rights reserved.</span>
+        <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+        <span>Monroe, Connecticut</span>
+      </div>
+    </div>
+    <div class="disclaimer">This website is for general information and is not a substitute for emergency or crisis support. If you are in immediate danger, call emergency services. Please contact the practice directly to confirm services, availability, fees, and insurance coverage.</div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#main-nav');
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+      toggle.textContent = isOpen ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
