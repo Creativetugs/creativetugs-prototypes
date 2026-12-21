@@ -3,7 +3,7 @@ XFAZE MULLER / HOG WEBSITE CONCEPT
 Preview:
 - Open index.html in a browser.
 - Keep the assets folder beside index.html.
-- Audiomack embeds are live and require an internet connection.
+- Audiomack embeds are live and require an internet connection. Each song iframe stays 252px tall so the play button and waveform are not clipped.
 - Google Fonts are loaded online; local fallback fonts are provided.
 
 Notes:
